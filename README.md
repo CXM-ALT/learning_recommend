@@ -1,0 +1,2 @@
+# learning_recommend
+基于SpringSoot的个性化学习资源推荐系统
